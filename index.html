@@ -956,6 +956,7 @@ a.ev{display:flex;text-decoration:none;color:var(--fg);cursor:pointer}
 <script>
 (function(){
 var pages=["home","articles","article-1","article-2","article-3","article-4","article-5","article-6","characters","story","short","au","au-1","au-2","au-3","au-4","au-5","au-6","gifts","guestbook"];
+pages=pages.filter(function(p){return document.getElementById(p)});
 var names={home:"INDEX / 首頁",articles:"ARTICLES / 文章",characters:"CHARACTERS / 角色介紹",story:"MAIN STORY / 主線故事",short:"SHORT WORKS / 短篇作品",guestbook:"Message Terminal / 訪客區",au:"AU LINES / AU世界線","au-1":"AU-01 / 001 人魚奇幻AU","au-2":"AU-02 / 002 現代師生AU","au-3":"AU-03 / 003 現代警探AU","au-4":"AU-04 / 004 嚮哨星際AU","au-5":"AU-05 / 005 研究員x人外AU","au-6":"AU-06 / 未命名",gifts:"GIFTS / 禮物"};
 var links=document.querySelectorAll("#nav a");
 var grps=document.querySelectorAll(".grp");
