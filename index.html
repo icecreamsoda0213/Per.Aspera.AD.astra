@@ -575,7 +575,7 @@ main{padding:0 16px 64px}
 <div class="pl-title" id="plTitle">曲名 01</div>
 <div class="pl-art" id="plArtist">作者</div>
 <div class="pl-row"><span class="m" id="plCur">00:00</span><input id="plSeek" class="pl-range" type="range" min="0" max="100" value="0" step="0.1" aria-label="播放進度"></div>
-<div class="pl-row"><span class="m">VOL</span><input id="plVol" class="pl-range" type="range" min="0" max="1" step="0.01" value="0.6" aria-label="音量"></div>
+<div class="pl-row"><span class="m">VOL</span><input id="plVol" class="pl-range" type="range" min="0" max="1" step="0.01" value="0.4" aria-label="音量"></div>
 </div></div>
 <div class="pl-strip" role="group" aria-label="Playback controls">
 <button id="plOpen" class="pl-open" aria-expanded="false" aria-controls="plPanel" aria-label="展開播放器"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 15 12 9 18 15"/></svg></button>
@@ -1189,7 +1189,9 @@ au.addEventListener("ended",function(){if(shuffle||i<TRACKS.length-1)load(pickNe
 au.volume=parseFloat(vol.value);
 load(0,false);
 })();
-(function(){
+(function(document.getElementById("enter").addEventListener("click",function(){
+  if(TRACKS[0].src)au.play().catch(function(){});
+});){
 var dlg=document.getElementById("lb");if(!dlg||!dlg.showModal)return;
 var art=dlg.querySelector(".lb-art"),cap=dlg.querySelector(".lb-cap"),last=null;
 document.querySelectorAll(".avatar").forEach(function(b){
