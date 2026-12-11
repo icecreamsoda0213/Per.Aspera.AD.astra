@@ -529,6 +529,7 @@ a.ev{display:flex;text-decoration:none;color:var(--fg);cursor:pointer}
 @keyframes copyrun{to{transform:translateX(-50%)}}
 .copyrun+.foot{margin-top:0}
 .evimg,.imgslide{grid-template:minmax(0,1fr)/minmax(0,1fr);overflow:hidden;min-height:0}
+.artimg{grid-template:minmax(0,1fr)/minmax(0,1fr);overflow:hidden}
 </style>
 </head>
 <body>
@@ -658,13 +659,13 @@ a.ev{display:flex;text-decoration:none;color:var(--fg);cursor:pointer}
 <section id="articles" hidden>
 <div class="page-h"><div class="m">ARTICLES</div><h2>文章</h2><p>文章與短文。</p></div>
 <div class="posts">
-<a class="ev" href="#article-1"><div class="evimg">ARTICLE IMAGE 1</div><div class="evbody"><span class="m">2026/12/20</span><h3>網站開張！</h3><p>歡迎來到本站！</p></div></a>
+<a class="ev" href="#article-1"><div class="evimg"><div class="evimg"><img src="images/article1.jpg" alt="文章 1 縮圖"></div></div><div class="evbody"><span class="m">2026/12/20</span><h3>網站開張！</h3><p>歡迎來到本站！</p></div></a>
 <!--
-  <a class="ev" href="#article-2"><div class="evimg">ARTICLE IMAGE 2</div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 2</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
-<a class="ev" href="#article-3"><div class="evimg">ARTICLE IMAGE 3</div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 3</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
-<a class="ev" href="#article-4"><div class="evimg">ARTICLE IMAGE 4</div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 4</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
-<a class="ev" href="#article-5"><div class="evimg">ARTICLE IMAGE 5</div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 5</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
-<a class="ev" href="#article-6"><div class="evimg">ARTICLE IMAGE 6</div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 6</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
+  <a class="ev" href="#article-2"><div class="evimg"><div class="evimg"><img src="images/article1.jpg" alt="文章 2 縮圖"></div></div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 2</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
+<a class="ev" href="#article-3"><div class="evimg"><div class="evimg"><img src="images/article1.jpg" alt="文章 3 縮圖"></div></div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 3</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
+<a class="ev" href="#article-4"><div class="evimg"><div class="evimg"><img src="images/article1.jpg" alt="文章 4 縮圖"></div></div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 4</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
+<a class="ev" href="#article-5"><div class="evimg"><div class="evimg"><img src="images/article1.jpg" alt="文章 5 縮圖"></div></div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 5</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
+<a class="ev" href="#article-6"><div class="evimg"><div class="evimg"><img src="images/article1.jpg" alt="文章 6 縮圖"></div></div><div class="evbody"><span class="m">2026/11/25</span><h3>文章標題 6</h3><p>這裡放文章摘要,最多顯示兩行。</p></div></a>
   -->
 </div>
 </section>
@@ -673,7 +674,7 @@ a.ev{display:flex;text-decoration:none;color:var(--fg);cursor:pointer}
 <div class="page-h"><div class="m">ARTICLE 01 / 2026/11/25</div><h2>網站開張！</h2></div>
 <div class="back"><a class="btn ghost" href="#articles">返回文章列表</a></div>
 <article class="artdoc fr">
-<div class="artimg">ARTICLE IMAGE 1</div>
+<div class="artimg"><div class="artimg"><img src="images/article1.jpg" alt="文章 1 圖片"></div></div>
 <div class="artbody">
 <p>歡迎來到本站！</p>
 <p>我是管理人- Matcha！</p>
@@ -687,7 +688,7 @@ a.ev{display:flex;text-decoration:none;color:var(--fg);cursor:pointer}
 <div class="page-h"><div class="m">ARTICLE 02 / 2026/11/25</div><h2>文章標題 2</h2></div>
 <div class="back"><a class="btn ghost" href="#articles">返回文章列表</a></div>
 <article class="artdoc fr">
-<div class="artimg">ARTICLE IMAGE 2</div>
+<div class="artimg"><div class="artimg"><img src="images/article1.jpg" alt="文章 2 圖片"></div></div>
 <div class="artbody">
 <p>這裡是文章全文的第一段。之後可以直接把文章內容貼在這裡,每一段用一個段落標籤包起來。</p>
 <p>這裡是第二段。文章頁面會沿用整個網站的字型與字距設定,段落之間保留適合閱讀的行距。</p>
@@ -700,7 +701,7 @@ a.ev{display:flex;text-decoration:none;color:var(--fg);cursor:pointer}
 <div class="page-h"><div class="m">ARTICLE 03 / 2026/11/25</div><h2>文章標題 3</h2></div>
 <div class="back"><a class="btn ghost" href="#articles">返回文章列表</a></div>
 <article class="artdoc fr">
-<div class="artimg">ARTICLE IMAGE 3</div>
+<div class="artimg"><div class="artimg"><img src="images/article1.jpg" alt="文章 3 圖片"></div></div>
 <div class="artbody">
 <p>這裡是文章全文的第一段。之後可以直接把文章內容貼在這裡,每一段用一個段落標籤包起來。</p>
 <p>這裡是第二段。文章頁面會沿用整個網站的字型與字距設定,段落之間保留適合閱讀的行距。</p>
@@ -713,7 +714,7 @@ a.ev{display:flex;text-decoration:none;color:var(--fg);cursor:pointer}
 <div class="page-h"><div class="m">ARTICLE 04 / 2026/11/25</div><h2>文章標題 4</h2></div>
 <div class="back"><a class="btn ghost" href="#articles">返回文章列表</a></div>
 <article class="artdoc fr">
-<div class="artimg">ARTICLE IMAGE 4</div>
+<div class="artimg"><div class="artimg"><img src="images/article1.jpg" alt="文章 4 圖片"></div></div>
 <div class="artbody">
 <p>這裡是文章全文的第一段。之後可以直接把文章內容貼在這裡,每一段用一個段落標籤包起來。</p>
 <p>這裡是第二段。文章頁面會沿用整個網站的字型與字距設定,段落之間保留適合閱讀的行距。</p>
@@ -726,7 +727,7 @@ a.ev{display:flex;text-decoration:none;color:var(--fg);cursor:pointer}
 <div class="page-h"><div class="m">ARTICLE 05 / 2026/11/25</div><h2>文章標題 5</h2></div>
 <div class="back"><a class="btn ghost" href="#articles">返回文章列表</a></div>
 <article class="artdoc fr">
-<div class="artimg">ARTICLE IMAGE 5</div>
+<div class="artimg"><div class="artimg"><img src="images/article1.jpg" alt="文章 5 圖片"></div></div>
 <div class="artbody">
 <p>這裡是文章全文的第一段。之後可以直接把文章內容貼在這裡,每一段用一個段落標籤包起來。</p>
 <p>這裡是第二段。文章頁面會沿用整個網站的字型與字距設定,段落之間保留適合閱讀的行距。</p>
@@ -739,7 +740,7 @@ a.ev{display:flex;text-decoration:none;color:var(--fg);cursor:pointer}
 <div class="page-h"><div class="m">ARTICLE 06 / 2026/11/25</div><h2>文章標題 6</h2></div>
 <div class="back"><a class="btn ghost" href="#articles">返回文章列表</a></div>
 <article class="artdoc fr">
-<div class="artimg">ARTICLE IMAGE 6</div>
+<div class="artimg"><div class="artimg"><img src="images/article1.jpg" alt="文章 6 圖片"></div></div>
 <div class="artbody">
 <p>這裡是文章全文的第一段。之後可以直接把文章內容貼在這裡,每一段用一個段落標籤包起來。</p>
 <p>這裡是第二段。文章頁面會沿用整個網站的字型與字距設定,段落之間保留適合閱讀的行距。</p>
