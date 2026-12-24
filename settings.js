@@ -39,7 +39,7 @@ var HOME = {
 
 // 首頁 Updates 卡片。link 是點了去哪裡，例如 "#article/article-1"、"#story"、"#au-1"
 var UPDATES = [
-  { t: "網站開張！", date: "2026/12/10", desc: "歡迎來到本站，我是管理員Matcha！<br>這裡記錄我的【A date with Death 2】的相關創作備份！</br><br>年紀大了就會想把一些活在世界上的經過記錄下來哈哈...</br><br>慢慢逛吧！：）</br>", img: "images/home/small_img01.jpg", link: "#article/article-1" },
+  { t: "網站開張！", date: "2026/12/10", desc: "歡迎來到本站，我是管理員Matcha！", img: "images/home/small_img01.jpg", link: "#article/article-1" },
   // { t: "事件標題 2", date: "2026/11/25", desc: "這裡放網站更新的說明文字。", img: "", link: "#articles" },
 ];
 
@@ -55,7 +55,7 @@ var MUSIC = [
 // 一篇一行，排在越上面，列表就越前面。
 // file 是內文檔名（英文、數字、-，不能重複），內文放在 articles/檔名.txt
 var ARTICLES = [
-  { t: "網站開張！", date: "2026/12/20", desc: "歡迎來到本站！", file: "article-1", img: "images/article1.jpg" },
+  { t: "網站開張！", date: "2026/12/20", desc: "歡迎來到本站！<br>這裡記錄我的【A date with Death 2】的相關創作備份！</br><br>年紀大了就會想把一些活在世界上的經過記錄下來哈哈...</br><br>慢慢逛吧！：）</br>", file: "article-1", img: "images/article1.jpg" },
   // { t: "文章標題 2", date: "2026/11/25", desc: "這裡放文章摘要，最多顯示兩行。", file: "article-2", img: "images/article2.jpg" },
   // { t: "文章標題 3", date: "2026/11/25", desc: "這裡放文章摘要，最多顯示兩行。", file: "article-3", img: "images/article3.jpg" },
 ];
