@@ -64,9 +64,9 @@ var ARTICLES = [
 // avatar 頭像（3:4）　full 點頭像後放大的立繪。留空 "" 會顯示灰底文字
 var CHARACTERS = [
   { name: "0213", avatar: "", full: "", spec: [
-    ["Gender", "—"],
-    ["Station", "—"],
-    ["Position", "—"],
+    ["Gender", "Male or Female both ok"],
+    ["Station", "29th"],
+    ["Position", "Trainee"],
     ["Glamour", "—"],
     ["Hobbies", "—"],
     ["Likes", "—"],
@@ -74,7 +74,7 @@ var CHARACTERS = [
     ["Brief Introduction", "—"],
   ]},
   { name: "5012", avatar: "", full: "", spec: [
-    ["Gender", "—"],
+    ["Gender", "Male"],
     ["Station", "—"],
     ["Position", "—"],
     ["Glamour", "—"],
