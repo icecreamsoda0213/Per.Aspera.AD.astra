@@ -124,9 +124,9 @@ var AU = [
   { code: "AU-05", t: "005 研究員x人外AU", desc: "需要密碼才能閱讀。", img: "", password: "demo", note: "此AU有些許獵奇、SCP要素，請斟酌觀看。", works: [
     // { t: "第 01 話 章名", date: "2026/11/25", comic: "au5-01", pages: 4 },
   ]},
-  //{ code: "AU-06", t: "未命名", desc: "需要密碼才能閱讀。", img: "", password: "demo", note: "", works: [
+  { code: "AU-06", t: "未命名", desc: "需要密碼才能閱讀。", img: "", password: "demo", note: "", works: [
     // { t: "第 01 話 章名", date: "2026/11/25", comic: "au6-01", pages: 4 },
-  ]},//
+  ]},
 ];
 
 // ===== 7. 委託及禮物 =====
