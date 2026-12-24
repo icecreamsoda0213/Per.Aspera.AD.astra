@@ -150,7 +150,7 @@ var FORM = {
 };
 
 // ===== 9. 頁尾 =====
-var UPDATED = "2026/12/10";   // Last Updated
+var UPDATED = "2026/12/20";   // Last Updated
 var COPYRIGHT = "All content on this website consists of fanworks based on the game's universe. The original worldbuilding and related materials remain the property of the game's developers and respective copyright holders. Original characters, writings, and creative works featured on this website remain the property of their respective creators.Reposting, adapting, or using any content for commercial purposes without prior permission from the respective creators is prohibited.版權聲明｜本站內容皆為基於遊戲世界觀之二次創作。原作世界觀及相關素材之版權歸原遊戲製作團隊及其著作權人所有；本站所刊載之原創角色、文字及創作內容，其著作權歸各原作者所有。未經作者事先許可，請勿擅自轉載、改作或用於任何商業用途。";
 // 橫幅跑馬燈（200x40，建議做 400x80）。img 留空會顯示灰底文字，url 是點了去的網址
 var BANNERS = [
