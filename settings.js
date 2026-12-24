@@ -67,7 +67,7 @@ var CHARACTERS = [
     ["Gender", "Male or female both ok"],
     ["Station", "29th"],
     ["Position", "Trainee"],
-    ["Glamour", "—"],
+    ["Glamour", "Uranomitra franciae"],
     ["Hobbies", "—"],
     ["Likes", "—"],
     ["Dislikes", "—"],
