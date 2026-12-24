@@ -39,7 +39,7 @@ var HOME = {
 
 // 首頁 Updates 卡片。link 是點了去哪裡，例如 "#article/article-1"、"#story"、"#au-1"
 var UPDATES = [
-  { t: "網站開張！", date: "2026/12/10", desc: "歡迎來到本站！", img: "images/home/small_img01.jpg", link: "#article/article-1" },
+  { t: "網站開張！", date: "2026/12/10", desc: "歡迎來到本站，我是管理員Matcha！<br>這裡記錄我的【A date with Death 2】的相關創作備份！</br><br>年紀大了就會想把一些活在世界上的經過記錄下來哈哈...</br><br>慢慢逛吧！：）</br>", img: "images/home/small_img01.jpg", link: "#article/article-1" },
   // { t: "事件標題 2", date: "2026/11/25", desc: "這裡放網站更新的說明文字。", img: "", link: "#articles" },
 ];
 
