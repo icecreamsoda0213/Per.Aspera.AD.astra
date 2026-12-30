@@ -39,7 +39,7 @@ var HOME = {
 
 // 首頁 Updates 卡片。link 是點了去哪裡，例如 "#article/article-1"、"#story"、"#au-1"
 var UPDATES = [
-  { t: "網站開張！", date: "2026/12/10", desc: "歡迎來到本站，我是管理員Matcha！", img: "images/home/small_img01.jpg", link: "#article/article-1" },
+  { t: "網站開張！", date: "2026/12/10", desc: "歡迎來到本站，我是管理員Matcha！", img: "images/home/small_img04.jpg", link: "#article/article-1" },
   // { t: "事件標題 2", date: "2026/11/25", desc: "這裡放網站更新的說明文字。", img: "", link: "#articles" },
 ];
 
@@ -132,12 +132,17 @@ var AU = [
 // ===== 7. 委託及禮物 =====
 // type：art 繪圖、text 文章、goods 周邊、nsfw 限制級（會先確認是否滿 18 歲）　img 圖片（4:3）留空會顯示灰底　url 可不填，填了點卡片會開新分頁
 var GIFTS = [
-  { type: "art",   t: "000", by: "Aren", img: "images/gift/001.jpg", url: "" },
-  { type: "art",   t: "000", by: "猫山モノ", img: "images/gift/002.png", url: "" },
+  { type: "art",   t: "001", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 小慕", img: "images/gift/001.jpg", url: "" },
+  { type: "art",   t: "002", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 Yorunokage", img: "images/gift/002.png", url: "" },
+  { type: "art",   t: "003", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 Yorunokage", img: "images/gift/003.png", url: "" },
+  { type: "art",   t: "004", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 Yorunokage", img: "images/gift/004.jpg", url: "" },
+  { type: "art",   t: "005", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 嬌嫩老登", img: "images/gift/005.jpg", url: "" },
+  { type: "art",   t: "006", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 Yangjin", img: "images/gift/006.jpg", url: "" },
+  { type: "art",   t: "007", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 Aren", img: "images/gift/007.jpg", url: "" },
+  { type: "art",   t: "008", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 猫山モノ", img: "images/gift/008.png", url: "" },
   { type: "text",  t: "作品標題", by: "作者 @帳號", img: "", url: "" },
   { type: "art",   t: "作品標題", by: "作者 @帳號", img: "", url: "" },
  // { type: "goods", t: "作品標題", by: "作者 @帳號", img: "", url: "" },
-  { type: "nsfw",  t: "001", by: "Yorunokage", img: "images/NSFW/001.jpg", url: "" },
   { type: "nsfw",  t: "作品標題", by: "作者 @帳號", img: "", url: "" },
 ];
 
