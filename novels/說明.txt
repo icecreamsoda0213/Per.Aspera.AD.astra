@@ -1,0 +1,1 @@
+這裡放小說內文，一話一個 txt，例如 novels/short-01.txt。
