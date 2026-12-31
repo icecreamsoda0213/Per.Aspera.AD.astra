@@ -110,19 +110,19 @@ var SHORT = [
 // 要連到有密碼的平台：在 works 裡用「圖加連結」的寫法，點了會開新分頁
 //   { t: "第 01 話 章名", date: "2026/12/31", cover: "images/封面.jpg", url: "https://平台網址" },
 var AU = [
-  { code: "AU-01", t: "001 人魚奇幻AU", desc: "一句話簡介。", img: "", lock: false, note: "", works: [
+  { code: "AU-01", t: "001 人魚奇幻AU", desc: "探險家0213x人魚5012", img: "", lock: false, note: "", works: [
     // { t: "第 01 話 章名", date: "2026/11/25", comic: "au1-01", pages: 4 },
   ]},
-  { code: "AU-02", t: "002 現代師生AU", desc: "一句話簡介。", img: "", lock: false, note: "", works: [
+  { code: "AU-02", t: "002 現代師生AU", desc: "學生0213x教師5012", img: "", lock: false, note: "", works: [
     // { t: "第 01 話 章名", date: "2026/11/25", comic: "au2-01", pages: 4 },
   ]},
-  { code: "AU-03", t: "003 現代警探AU", desc: "一句話簡介。", img: "", lock: false, note: "", works: [
+  { code: "AU-03", t: "003 現代警探AU", desc: "復職後的前前線員警0213x上司5012", img: "", lock: false, note: "", works: [
     // { t: "第 01 話 章名", date: "2026/11/25", comic: "au3-01", pages: 4 },
   ]},
-  { code: "AU-04", t: "004 嚮哨星際AU", desc: "一句話簡介。", img: "", lock: false, note: "", works: [
+  { code: "AU-04", t: "004 嚮哨星際AU", desc: "嚮導0213x哨兵5012", img: "", lock: false, note: "", works: [
     // { t: "第 01 話 章名", date: "2026/11/25", comic: "au4-01", pages: 4 },
   ]},
-  { code: "AU-05", t: "005 研究員x人外AU", desc: "一句話簡介。", img: "", lock: true, note: "此AU有些許獵奇、SCP要素，請斟酌觀看。", works: [
+  { code: "AU-05", t: "005 研究員x人外AU", desc: "未知生物0213x研究員5012", img: "", lock: true, note: "此AU有些許獵奇、SCP要素，請斟酌觀看。", works: [
      { t: "AU05", by: "作者名", img: "images/封面.jpg", url: "https://平台網址"　},
   ]},
   //{ code: "AU-06", t: "未命名", desc: "需要密碼才能閱讀。", img: "", lock: true, note: "", works: [
