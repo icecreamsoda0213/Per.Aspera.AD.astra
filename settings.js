@@ -144,7 +144,7 @@ var GIFTS = [
   { type: "text",  t: "作品標題", by: "作者 @帳號", img: "", url: "" },
   { type: "art",   t: "作品標題", by: "作者 @帳號", img: "", url: "" },
  // { type: "goods", t: "作品標題", by: "作者 @帳號", img: "", url: "" },
-  { type: "sp",    t: "作品標題", by: "作者 @帳號", img: "", url: "" },
+  { type: "sp", t: "001", by: "作者名", img: "images/封面.jpg", url: "https://平台網址" },},
 ];
 
 // ===== 8. 訪客區 Google 表單 =====
