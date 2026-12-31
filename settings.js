@@ -146,9 +146,8 @@ var GIFTS = [
   { type: "art",   t: "011", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 蘋果池", img: "images/gift/011.png", url: "" },
   { type: "art",   t: "012", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 噗泥", img: "images/gift/012.png", url: "" },
   { type: "art",   t: "013", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 沈船", img: "images/gift/013.png", url: "" },
-  { type: "art",   t: "014", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 旅人", img: "images/gift/014.png", url: "" },
+  { type: "art",   t: "014", by: "𝖳𝗁𝖺𝗇𝗄𝗌 𝖿𝗈𝗋 旅人", img: "images/gift/014.PNG", url: "" },
   { type: "text",  t: "作品標題", by: "作者 @帳號", img: "", url: "" },
-  { type: "art",   t: "作品標題", by: "作者 @帳號", img: "", url: "" },
  // { type: "goods", t: "作品標題", by: "作者 @帳號", img: "", url: "" },
   { type: "sp", t: "001", by: "作者名", img: "images/封面.jpg", url: "https://平台網址" },
 ];
