@@ -123,7 +123,7 @@ var AU = [
     // { t: "第 01 話 章名", date: "2026/11/25", comic: "au4-01", pages: 4 },
   ]},
   { code: "AU-05", t: "005 研究員x人外AU", desc: "一句話簡介。", img: "", lock: true, note: "此AU有些許獵奇、SCP要素，請斟酌觀看。", works: [
-    // { t: "第 01 話 章名", date: "2026/11/25", comic: "au5-01", pages: 4 },
+     { t: "AU05", by: "作者名", img: "images/封面.jpg", url: "https://平台網址"　},
   ]},
   //{ code: "AU-06", t: "未命名", desc: "需要密碼才能閱讀。", img: "", lock: true, note: "", works: [
     // { t: "第 01 話 章名", date: "2026/11/25", comic: "au6-01", pages: 4 },
